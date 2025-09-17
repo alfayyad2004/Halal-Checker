@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Halal Scanner AI",
+  "description": "An AI-powered application to scan food items and determine if they are Halal, Haram, or Doubtful based on their ingredients and packaging using the Gemini API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
